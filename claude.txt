@@ -1,0 +1,3 @@
+claude --channels plugin:telegram@claude-plugins-official
+
+3score
